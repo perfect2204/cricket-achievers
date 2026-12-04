@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRICKET ARCHIVES – The Home of Cricket Legends</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <a href="#home" class="logo">CRICKET <span>ARCHIVES</span></a>
+  <div class="links">
+    <a href="#home">Home</a><a href="#categories">Categories</a><a href="#legends">Legends</a>
+    <a href="#records">Records</a><a href="#worldcups">World Cups</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+  <div class="hero-in">
+    <h1>Explore the Legends of Cricket</h1>
+    <p>Discover the greatest cricketers, their journeys, records and achievements.</p>
+    <input id="search" type="search" placeholder="Search cricketers by name…" aria-label="Search cricketers">
+  </div>
+</header>
+
+<!-- CATEGORIES -->
+<section id="categories" class="wrap">
+  <h2>Popular Categories</h2>
+  <div class="cats">
+    <button data-role="Batsman">🏏 Batsmen</button>
+    <button data-role="Bowler">🎯 Bowlers</button>
+    <button data-role="All-rounder">⚡ All-rounders</button>
+    <button data-role="Wicketkeeper">🧤 Wicketkeepers</button>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="wrap">
+  <h2>Featured Legends</h2>
+  <div id="featured" class="grid"></div>
+</section>
+
+<!-- ALL PLAYERS + FILTERS -->
+<section id="legends" class="wrap">
+  <h2>All Legends</h2>
+  <div class="filters">
+    <select id="fCountry"><option value="">All countries</option></select>
+    <select id="fRole"><option value="">All roles</option>
+      <option>Batsman</option><option>Bowler</option><option>All-rounder</option><option>Wicketkeeper</option></select>
+    <select id="fFormat"><option value="">All formats</option>
+      <option value="t">Test</option><option value="o">ODI</option><option value="p">T20I</option></select>
+    <select id="fSort"><option value="az">Sort A → Z</option><option value="za">Sort Z → A</option></select>
+    <button id="reset">Reset</button>
+  </div>
+  <p id="count" class="muted"></p>
+  <div id="grid" class="grid"></div>
+</section>
+
+<!-- RECORDS -->
+<section id="records" class="wrap">
+  <h2>Greatest Cricket Records</h2>
+  <div id="recordList" class="rec"></div>
+</section>
+
+<!-- WORLD CUP WINNERS -->
+<section id="worldcups" class="wrap">
+  <h2>Men's ODI World Cup Winners</h2>
+  <table class="tbl"><thead><tr><th>Year</th><th>Winner</th></tr></thead><tbody id="wcBody"></tbody></table>
+</section>
+
+<footer>
+  <b>CRICKET ARCHIVES</b> – an informational fan project. Photos load from Wikipedia / Wikimedia Commons under their respective licences.
+  Statistics marked "Unavailable" were not verified. Verify figures at ESPNcricinfo before relying on them.
+</footer>
+
+<!-- PROFILE MODAL -->
+<div id="modal" class="modal" hidden><div class="box"><button id="close" aria-label="Close">×</button><div id="detail"></div></div></div>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
